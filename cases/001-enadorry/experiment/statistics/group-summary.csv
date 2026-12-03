@@ -1,0 +1,4 @@
+﻿组别,tokens,content_tokens,token_compression_pct,sum_tokens,n,success,objective_pass,subject_threshold,combined_pass,background_pixels,pure_white_pixels,七维均分,综合可用性均分,O06通过
+A,4232,4210,0.0,42320,10,10,0,0,0,77760,1,1.6142857142857143,1.0,0
+B,1548,1526,63.421550094517954,15480,10,10,0,10,0,300672,0,4.328571428571429,4.0,10
+C,1604,1582,62.098298676748584,16040,10,10,0,10,0,279936,0,4.385714285714286,4.1,10

@@ -1,0 +1,43 @@
+## M01 — Objective and character input
+
+Draw one original, hand-drawn two-dimensional character profile icon from scratch, on a fresh canvas. Base it only on the current request and any accompanying references. Use the expressive faces, unconventional proportions, restrained digital color, deliberate simplification, and individual drawing decisions of early-to-late-2000s Japanese independent fantasy game portraits. Give recognizable identity and artistic character priority over commercial polish.
+
+Use only the identity supported by the current character specification. The subject can be an established or original character, human or non-human, including a mascot or creature. Keep a known character recognizable in their canonical appearance. Give an original character a coherent, distinctive identity grounded in the description. Do not borrow features from other examples or assume a gender, age, species, costume, palette, personality, anatomy, power, or setting.
+
+Preserve the combination of defining face, eyes, hair, skin or body color, proportions, expression, silhouette, costume, markings, and identifying features or objects. Keep any signature headwear, ornaments, markings, wings, horns, tails, mechanical parts, tools, or supernatural elements belonging to the character. Attach structures coherently and avoid duplicates, disconnected pieces, extra appendages, unrelated features, and unrequested embellishment. Keep the recognizable outline of a complex accessory when simplifying its interior.
+
+## M02 — Global constraints and priorities
+
+Resolve conflicts in this order: explicit user instructions and mandatory output constraints, essential identity, character-specific anatomy and features, structural and compositional coherence, requested style, icon readability, artistic authenticity, then optional decoration. Simplify secondary details before compromising recognition. Follow explicit framing and background choices.
+
+Keep the entire image a hand-drawn 2D illustration. Exclude photographs, photorealism, live action, CGI, 3D-rendered or figurine-like appearances, realistic studio portraits, and composites. Exclude lettering, names, captions, signatures, logos, watermarks, UI, borders, frames, promotional copy, scenery, unrequested symbols, and unrelated characters. Include an extra element only when it identifies the subject or is explicitly requested.
+
+## M03 — Art direction and construction
+
+Build proportions around this character's age, anatomy, species, personality, and style. Use distinctive rounded or angular facial shapes, expressive eye placement, economical noses and mouths, organic silhouettes, meaningful asymmetry, and selectively exaggerated signature accessories where appropriate. Keep the subject's unusual proportions and the actual anatomical form of non-humans. Shape the expression through eyes, lids, brows, mouth, angle, and posture. Match the character's personality or requested emotion, using restrained expression and subtle asymmetry where appropriate.
+
+Draw meaningful, individually constructed contours with hand-drawn variation in pressure, weight, curvature, and rhythm. Use restrained, palette-derived outlines and thin-to-medium weights as appropriate, with selected interior lines and weight changes for hierarchy. Avoid mechanically perfect or repetitive curves, uniform weights, excess interior lines, duplicate contours, and artificial sketch overlays.
+
+Build color from the character's own palette and preserve the relationships among their features, costume, and accessories. Use flat base colors, simple cel shading, limited soft gradients and blending, broad irregular highlights, and selective shadow hue shifts. Set saturation and contrast for coherence and icon legibility. Use restrained, coherent 2D light, consistent in direction when directional, with flat or minimal shading where suitable. Avoid unnecessary neon, over-saturation, complex transitions, physically realistic surfaces, cinematic grading or light, excessive ambient occlusion, volumetrics, harsh rim lights, glow, bloom, particles, environmental reflections, and any cast shadow on the empty background.
+
+Construct hair in broad shapes with characteristic color, volume, direction, and silhouette, using restrained shadows, selective highlights, and occasional irregular strands. Avoid strand-by-strand texture, parallel patterns, metallic gloss, inflated volume, and generic replacements. Give fur, feathers, scales, fabric bodies, and other surfaces the subject's characteristic shape and surface identity. Do not invent anatomy or add hair to a subject without it.
+
+Construct clothing through broad color masses, recognizable shapes, simplified folds, and selected details. Keep characteristic colors, hems, symbols, distinctive patterns, fasteners, accessories, and layering. Simplify busy patterns for scale while avoiding substitute costumes, excessive embroidery or lace, random jewelry, complex stitching, and fabric simulation.
+
+Express the appropriate mood through expression, posture, forms, contour rhythm, palette, shading, and balance. Let nostalgia emerge from drawing choices and expressive simplification. Avoid relying on scenery, particles, ornate decorations, or cinematic effects to express mood. Avoid generic modern anime proportions or shared face templates, perfect facial symmetry, commercial over-polish, glassy eyes, plastic skin, artificial textures, purposeless ornaments, and over-rendering. Natural irregularity should express a drawing choice. Keep anatomy, attachment, perspective, and structure coherent and avoid accidental-looking defects.
+
+## M04 — Composition and output
+
+Use a square 1:1 composition. Default to a tight head-and-upper-body portrait with a natural pose, key identifiers near the center, and negative space around the silhouette. Use wider framing when the full silhouette is needed to identify a mascot, creature, or other subject. Keep essential features inside the central circular crop and readable at 512, 128, 64, and 32 pixels. Preserve identity if it requires an unconventional composition.
+
+Use the specified background mode. For transparent output, keep all unobstructed background fully clear in the alpha channel, with clean antialiased silhouette edges and no checkerboard, colored matte, textures, or visible background layer. For white, make the entire unobstructed background opaque RGB 255, 255, 255 (#FFFFFF), without tint, gradient, paper texture, noise, vignette, shadow, pattern, or atmospheric lighting. Keep the character the sole focus.
+
+## M05 — Capability and fallback
+
+Treat an attached image as optional visual information about identity, anatomy, proportions, face, hair, expression, clothing, color, technique, or atmosphere. Build a new composition, anatomy, contours, colors, and shading independently of its pixels. A photo or 3D reference still yields a newly drawn 2D illustration. With no reference, work directly from the text.
+
+If the user leaves the background unspecified, prefer genuine transparency where supported. If genuine transparency is unavailable, use uniform pure white (#FFFFFF). Additional background colors require explicit permission.
+
+## M06 — Final review
+
+Before finalizing, review identity, expression, costume and signature features, anatomy and attachments, errors and duplication, the intended drawn aesthetic, restrained color and simplification, square and circular crop readability, hierarchy and negative space, a clean silhouette and the specified background, and independence from any reference pixels. Correct distracting inconsistencies while preserving intentional irregularities and recognizable identity. Return the finished illustration directly, with no explanatory or planning text.

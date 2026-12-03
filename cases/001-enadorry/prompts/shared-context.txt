@@ -1,0 +1,3 @@
+Character specification for this illustration: an original adult woman who works as a field botanist. She has warm brown skin, a short dark-brown bob with a clearly visible brass crescent hair clip, a muted teal jacket with a broad collar, and a burnt-orange scarf. She has a calm, observant expression. Keep the crescent clip, the jacket collar, and the scarf readable together. Use the text specification alone.
+
+Required background for this illustration: uniform opaque pure white (#FFFFFF, RGB 255, 255, 255, alpha 255 if present). Keep clean antialiased edges around the character. The background contains no scenery, lettering, shadows, texture, gradient, or decorative elements.

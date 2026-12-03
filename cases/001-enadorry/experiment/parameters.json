@@ -1,0 +1,71 @@
+{
+  "experiment_id": "PC-P1-R1",
+  "platform": {
+    "os": "Windows (64-bit)",
+    "comfyui": "0.42.1",
+    "python": "3.13.12",
+    "pytorch": "2.12.1+cu130",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "custom_node_revision": "UNKNOWN",
+    "full_weight_sha256": "UNKNOWN"
+  },
+  "configuration": {
+    "model": "Qwen Image 2.1 Turbo INT8",
+    "width": 1024,
+    "height": 1024,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler": "euler",
+    "batch_size": 1,
+    "reference_image": null,
+    "automatic_prompt_rewrite": false,
+    "background": "opaque #FFFFFF",
+    "mode": "text-to-image",
+    "workflow_template": "workflow-template.json",
+    "initial_batch_size": 10,
+    "continuation_batch_sizes": [
+      5,
+      6,
+      6,
+      3
+    ]
+  },
+  "frozen_input": {
+    "encoding": "UTF-8",
+    "join_hex": "0a0a",
+    "group_sha256": {
+      "A": "8dc42acb5c508fc75b9194cbe94f01c0077b02912ca6c99fae1b1f74c445b135",
+      "B": "1267bb3d646c3062cb7bed646587069687ce1b88a61447137737a28f3c09b159",
+      "C": "1f3dde432b3125b7acdf5e98b512cbbea7bc9179980aff68c5b9b05bb0fbcb28"
+    },
+    "shared_context_sha256": "41c1a76702f7bc1ea297f2e911f26de76710ce5c0640c864df2cc5f46c64a507",
+    "submitted_sha256": {
+      "A": "4ab50b26da557a03268d4e5503fe4cfc7a37ece02a914a799f7d7cfbc7338cab",
+      "B": "7d9a0e902be79a9413397fe4766aedc19f5e9a68dd9a2def63d08d1b2350f49b",
+      "C": "5c5ce4a3e88fe2f3cdf276ac41bce5c10b4303f09cce2c8d241c5592a0e26d98"
+    }
+  },
+  "token_counts": {
+    "A": {
+      "bytes": 23483,
+      "qwen_content_tokens": 4210,
+      "qwen_encoder_tokens": 4232,
+      "segments": 1,
+      "full_token_sequence_matches": true
+    },
+    "B": {
+      "bytes": 8246,
+      "qwen_content_tokens": 1526,
+      "qwen_encoder_tokens": 1548,
+      "segments": 1,
+      "full_token_sequence_matches": true
+    },
+    "C": {
+      "bytes": 8473,
+      "qwen_content_tokens": 1582,
+      "qwen_encoder_tokens": 1604,
+      "segments": 1,
+      "full_token_sequence_matches": true
+    }
+  }
+}
