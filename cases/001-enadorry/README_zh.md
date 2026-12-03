@@ -2,6 +2,8 @@
 
 [日本語](README_ja.md) · [研究报告 PDF](reports/report-zh.pdf) · [贡献与权限范围](CREDITS.md)
 
+对外发布 — [X 研究帖](https://x.com/xuyueling97/status/2128443360621076973) · [bilibili 中文文章](https://www.bilibili.com/opus/1277569684709834755)
+
 在同一 Qwen Image 2.1 Turbo、ComfyUI 0.42.1 文生图流程中，使用原创成年植物学者的文字设定和 10 个配对种子，比较 enadorry 原版 A、精简版 B 和重构版 C。每个种子为每组生成一张，合计 30 张。
 
 | 指标 | A 原版 | B 精简 | C 重构 |

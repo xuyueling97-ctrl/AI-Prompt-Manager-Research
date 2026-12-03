@@ -2,6 +2,8 @@
 
 [中文版](README_zh.md) · [研究報告書 PDF](reports/report-ja.pdf) · [クレジットと許諾範囲](CREDITS.md)
 
+公開先 — [X の研究投稿](https://x.com/xuyueling97/status/2128443360621076973) · [bilibili の中国語記事](https://www.bilibili.com/opus/1277569684709834755)
+
 Qwen Image 2.1 Turbo と ComfyUI 0.42.1 を用い、enadorry 氏の原文 A、短縮版 B、再構成版 C を比較しました。成人の植物学者1人を文章で指定し、10個のシードそれぞれで3形式を1枚ずつ、計30枚生成しました。
 
 | 指標 | A 原文 | B 短縮版 | C 再構成版 |
